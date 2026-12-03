@@ -1,4 +1,4 @@
 <div align="center">
-<img src="https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_UHD.jpg" alt="Bing Wallpaper" width="100%">
-<em>瓦莱塔历史名城，马耳他 (© RudyBalasko/Getty Images)</em>
+<img src="https://cn.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_UHD.jpg" alt="Bing Wallpaper" width="100%">
+<em>雌猎豹与幼崽，桑布鲁地区，肯尼亚 (© Andy Rouse/Nature Picture Library)</em>
 </div>
