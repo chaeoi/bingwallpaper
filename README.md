@@ -1,4 +1,4 @@
 <div align="center">
-<img src="https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_UHD.jpg" alt="Bing Wallpaper" width="100%">
-<em>鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国 (© Diana Robinson Photography/Getty Images)</em>
+<img src="https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_UHD.jpg" alt="Bing Wallpaper" width="100%">
+<em>俯瞰多瑙河的渔人堡，布达佩斯，匈牙利 (© ZoltanGabor/Getty Images)</em>
 </div>
