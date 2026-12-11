@@ -1,4 +1,4 @@
 <div align="center">
-<img src="https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_UHD.jpg" alt="Bing Wallpaper" width="100%">
-<em>喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度 (© anand purohit/Getty Images)</em>
+<img src="https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_UHD.jpg" alt="Bing Wallpaper" width="100%">
+<em>一品红植株 (© egiadone/Getty Images)</em>
 </div>
