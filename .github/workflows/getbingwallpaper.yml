@@ -26,15 +26,15 @@ jobs:
         with:
           python-version: '3.13'
           cache: pip
-          cache-dependency-path: program/requirements.txt
+          cache-dependency-path: scripts/requirements.txt
 
       - name: Install dependencies
-        run: python -m pip install --disable-pip-version-check --requirement program/requirements.txt
+        run: python -m pip install --disable-pip-version-check --requirement scripts/requirements.txt
 
       - name: Update wallpaper archive
         run: |
-          python -m program.generate_json
-          python -m program.generate_readme
+          python -m scripts.generate_json
+          python -m scripts.generate_readme
 
       - name: Commit and push changes
         run: |
@@ -47,7 +47,7 @@ jobs:
             exit 0
           fi
 
-          wallpaper_date=$(python -c "from program.archive import load_archive; value = load_archive(require_sorted=True, require_contiguous=True)[0]['image_date']; print(f'{value[:4]}-{value[4:6]}-{value[6:]}')")
+          wallpaper_date=$(python -c "from scripts.archive import load_archive; value = load_archive(require_sorted=True, require_contiguous=True)[0]['image_date']; print(f'{value[:4]}-{value[4:6]}-{value[6:]}')")
           git commit -m "Update daily Bing wallpaper: ${wallpaper_date}"
           git pull --rebase origin main
           git push origin HEAD:main
