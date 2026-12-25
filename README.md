@@ -1,4 +1,4 @@
 <div align="center">
-<img src="https://cn.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_UHD.jpg" alt="Bing Wallpaper" width="100%">
-<em>冬日里的驯鹿，拉普兰大区，芬兰 (© Oliver Borchert/Shutterstock)</em>
+<img src="https://cn.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_UHD.jpg" alt="Bing Wallpaper" width="100%">
+<em>峰区国家公园，德比郡，英格兰 (© Pete Rowbottom/Getty Images)</em>
 </div>
